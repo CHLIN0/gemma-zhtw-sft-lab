@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.venv-*/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Working directories (datasets, scratch, run logs, LoRA checkpoints)
+/data/
+/tmp/
+/logs/
+/checkpoints/
+/outputs/
+/runs/
+
+# Model weights — these belong on HF Hub, not in git
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# Large archives
+*.tar.gz
+*.zip
+*.7z
+
+# HF cache (in case set to repo-relative)
+.cache/
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp

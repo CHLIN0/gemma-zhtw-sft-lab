@@ -1,0 +1,38 @@
+# Unsloth SFT stack — Windows + RTX 3090 (CUDA 12.8)
+#
+# Install via uv (see setup.ps1). torch is installed separately with cu128
+# index URL — do NOT add torch here.
+#
+# Versions pinned to BR's verified-working stack on Linux 3090; reproduced
+# on Windows native via uv.
+
+# Core training stack
+unsloth==2026.4.6
+unsloth_zoo
+bitsandbytes>=0.45.0
+transformers>=4.50.0
+datasets>=3.0.0
+peft>=0.14.0
+trl>=0.24.0
+accelerate>=1.0.0
+
+# Tokenizer / model utilities
+sentencepiece
+protobuf
+safetensors
+huggingface_hub
+
+# GPU acceleration
+# If `triton==3.6.0` install fails on Windows native, swap to `triton-windows==3.6.0`
+triton==3.6.0
+xformers==0.0.35
+
+# Notebook + monitoring
+jupyter
+ipykernel
+ipywidgets
+tensorboard
+
+# Data wrangling
+scipy
+pandas
